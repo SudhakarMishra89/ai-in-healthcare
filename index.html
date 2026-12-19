@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<!--
+  ==========================================================================
+  AI in Healthcare — Annual Winter Workshop Series (SVNIT Surat)
+  ==========================================================================
+  EDITING GUIDE (full instructions in README.md)
+  Every block you are likely to edit is marked with an "EDIT:" comment.
+  Search this file for "EDIT:" to jump between them.
+
+    Edition dates  -> <title>, meta description, HERO, KEY FACTS, SCHEDULE,
+                      REGISTRATION > Important dates, and the JSON-LD block
+                      just below. Search for "2027" and "2026" to find all.
+    Registration deadline countdown -> data-deadline on #reg-status (HERO)
+    Speakers       -> SPEAKERS section; copy one <li class="speaker-card">
+    Schedule       -> SCHEDULE section; a ready-made table is commented out
+    Fees / form    -> REGISTRATION section
+    People         -> ORGANISERS section
+  ==========================================================================
+-->
+<html lang="en-IN" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI in Healthcare — Winter Workshop Series 2027 | SVNIT Surat</title>
+  <!-- EDIT: description used by search engines and link previews -->
+  <meta name="description" content="AI in Healthcare: a one-week hybrid Short-Term Training Programme (STTP) cum internship opportunity, 4–8 January 2027, hosted by the Departments of Artificial Intelligence and Computer Science & Engineering, SVNIT Surat.">
+  <meta name="theme-color" content="#0b1f3a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AI in Healthcare — Winter Workshop Series 2027, SVNIT Surat">
+  <meta property="og:description" content="One-week hybrid STTP cum internship opportunity on AI in Healthcare, 4–8 January 2027, SVNIT Surat. Registration closes 25 December 2026.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+
+  <!-- EDIT: structured data for search engines. Update dates and fees each edition. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationEvent",
+    "name": "AI in Healthcare — One-Week Hybrid Short-Term Training Programme (STTP) cum Internship Opportunity",
+    "description": "Five-day hybrid STTP on AI in Healthcare covering machine learning, deep learning, biomedical signal analysis, neuroimaging, EEG/fMRI, cognition, emotion and trustworthy clinical AI.",
+    "startDate": "2027-01-04",
+    "endDate": "2027-01-08",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/MixedEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Sardar Vallabhbhai National Institute of Technology (SVNIT)",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Surat",
+        "addressRegion": "Gujarat",
+        "postalCode": "395007",
+        "addressCountry": "IN"
+      }
+    },
+    "organizer": {
+      "@type": "CollegeOrUniversity",
+      "name": "Sardar Vallabhbhai National Institute of Technology, Surat",
+      "url": "https://www.svnit.ac.in"
+    },
+    "maximumAttendeeCapacity": 50,
+    "offers": [
+      { "@type": "Offer", "name": "Students (UG/PG/PhD)", "price": "500", "priceCurrency": "INR", "url": "https://forms.gle/d3yzmmZv6EbZoY3cA" },
+      { "@type": "Offer", "name": "Academicians / Researchers / Scientists", "price": "1000", "priceCurrency": "INR", "url": "https://forms.gle/d3yzmmZv6EbZoY3cA" },
+      { "@type": "Offer", "name": "Practising engineers / Professionals", "price": "2000", "priceCurrency": "INR", "url": "https://forms.gle/d3yzmmZv6EbZoY3cA" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="AI in Healthcare, Winter Workshop Series, back to top">
+        <img class="brand-mark" src="assets/img/favicon.svg" alt="" width="34" height="34">
+        <span class="brand-text">
+          <span class="brand-title">AI in Healthcare</span>
+          <span class="brand-sub">Winter Workshop Series · SVNIT Surat</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        Menu
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#themes">Themes</a></li>
+          <li><a href="#speakers">Speakers</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#internship">Internship</a></li>
+          <li><a href="#registration">Registration</a></li>
+          <li><a href="#organisers">Organisers</a></li>
+          <li><a class="nav-cta" href="https://forms.gle/d3yzmmZv6EbZoY3cA">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <svg class="hero-signal" viewBox="0 0 800 320" aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid meet">
+        <path class="trace" d="M0 45.0 L5 44.4 L10 34.7 L15 36.9 L20 35.4 L25 35.8 L30 32.2 L35 34.7 L40 44.0 L45 44.2 L50 41.9 L55 41.1 L60 48.1 L65 41.4 L70 37.8 L75 34.0 L80 41.5 L85 32.1 L90 37.7 L95 39.0 L100 43.4 L105 42.0 L110 40.9 L115 47.1 L120 41.1 L125 39.8 L130 33.5 L135 37.7 L140 36.0 L145 35.1 L150 33.4 L155 43.5 L160 45.4 L165 43.7 L170 40.8 L175 45.0 L180 41.1 L185 34.0 L190 36.4 L195 37.4 L200 37.5 L205 35.1 L210 41.9 L215 45.8 L220 48.5 L225 39.3 L230 46.4 L235 39.7 L240 39.3 L245 33.9 L250 33.9 L255 38.0 L260 35.3 L265 39.1 L270 43.5 L275 48.4 L280 44.9 L285 41.8 L290 41.3 L295 43.4 L300 34.3 L305 34.5 L310 36.6 L315 42.9 L320 37.0 L325 41.6 L330 42.7 L335 48.0 L340 43.5 L345 42.2 L350 43.8 L355 36.6 L360 34.5 L365 32.9 L370 37.8 L375 38.1 L380 39.3 L385 38.7 L390 46.3 L395 45.6 L400 39.8 L405 37.6 L410 40.1 L415 38.4 L420 30.3 L425 35.9 L430 39.6 L435 43.9 L440 40.5 L445 47.9 L450 44.3 L455 44.7 L460 36.3 L465 42.6 L470 39.7 L475 34.2 L480 30.6 L485 37.3 L490 40.4 L495 41.1 L500 42.8 L505 44.0 L510 44.8 L515 38.9 L520 38.3 L525 37.1 L530 41.4 L535 32.8 L540 36.6 L545 39.7 L550 45.4 L555 38.3 L560 46.1 L565 47.4 L570 46.0 L575 39.7 L580 35.5 L585 38.5 L590 32.9 L595 35.8 L600 33.6 L605 42.7 L610 40.3 L615 42.2 L620 41.9 L625 45.2 L630 37.3 L635 35.2 L640 33.7 L645 37.4 L650 32.9 L655 36.4 L660 41.6 L665 42.1 L670 43.5 L675 40.2 L680 45.8 L685 40.5 L690 41.6 L695 35.4 L700 38.2 L705 35.9 L710 34.4 L715 34.1 L720 43.2 L725 44.1 L730 44.5 L735 41.4 L740 41.4 L745 44.9 L750 34.2 L755 34.2 L760 35.9 L765 36.7 L770 34.3 L775 44.1 L780 45.8 L785 47.7 L790 39.8 L795 42.9 L800 41.2"/>
+        <path class="trace" d="M0 89.0 L5 94.8 L10 97.7 L15 105.0 L20 101.0 L25 103.8 L30 104.5 L35 102.9 L40 97.3 L45 92.9 L50 93.1 L55 91.4 L60 91.7 L65 91.0 L70 102.6 L75 103.4 L80 102.6 L85 102.2 L90 108.3 L95 101.6 L100 95.2 L105 90.4 L110 94.4 L115 91.9 L120 91.0 L125 97.4 L130 104.2 L135 105.7 L140 99.7 L145 104.5 L150 102.8 L155 97.4 L160 91.3 L165 96.9 L170 94.9 L175 96.5 L180 92.6 L185 99.4 L190 105.1 L195 102.2 L200 102.1 L205 104.2 L210 101.0 L215 93.0 L220 94.7 L225 93.5 L230 95.5 L235 90.5 L240 96.6 L245 103.2 L250 108.1 L255 98.3 L260 103.1 L265 102.8 L270 99.4 L275 90.9 L280 91.5 L285 93.7 L290 92.8 L295 98.8 L300 98.9 L305 106.7 L310 104.7 L315 101.6 L320 99.7 L325 103.2 L330 92.0 L335 90.6 L340 90.4 L345 96.2 L350 96.6 L355 96.1 L360 102.1 L365 103.4 L370 105.5 L375 96.7 L380 100.2 L385 96.6 L390 96.2 L395 88.1 L400 98.4 L405 96.4 L410 99.2 L415 98.1 L420 103.2 L425 104.2 L430 99.0 L435 94.8 L440 99.2 L445 94.6 L450 89.6 L455 93.9 L460 95.8 L465 100.0 L470 96.9 L475 103.6 L480 105.3 L485 103.1 L490 96.6 L495 96.3 L500 94.8 L505 95.5 L510 90.1 L515 94.1 L520 101.1 L525 101.4 L530 100.5 L535 102.6 L540 107.0 L545 99.1 L550 98.3 L555 93.6 L560 97.5 L565 90.3 L570 94.9 L575 96.7 L580 104.0 L585 102.3 L590 99.9 L595 104.9 L600 105.5 L605 100.2 L610 91.0 L615 94.8 L620 92.6 L625 91.1 L630 90.3 L635 99.5 L640 101.6 L645 103.8 L650 102.6 L655 103.7 L660 101.5 L665 95.9 L670 91.4 L675 96.7 L680 96.7 L685 89.7 L690 100.0 L695 100.5 L700 104.4 L705 101.6 L710 106.0 L715 99.8 L720 99.2 L725 91.1 L730 93.7 L735 92.6 L740 93.1 L745 94.6 L750 97.3 L755 104.9 L760 101.4 L765 99.5 L770 100.3 L775 103.2 L780 93.0 L785 91.0 L790 94.6 L795 98.5 L800 94.6"/>
+        <path class="trace-hi" d="M0 161.5 L5 159.3 L10 158.8 L15 163.6 L20 160.6 L25 153.5 L30 145.9 L35 154.8 L40 151.3 L45 154.1 L50 149.6 L55 159.6 L60 162.7 L65 161.4 L70 155.9 L75 163.1 L80 157.4 L85 151.9 L90 147.0 L95 153.1 L100 152.1 L105 153.0 L110 157.9 L115 160.3 L120 165.1 L125 159.6 L130 159.1 L135 155.2 L140 155.4 L145 145.8 L150 148.4 L155 151.3 L160 151.9 L165 153.0 L170 158.3 L175 164.1 L180 161.9 L185 158.1 L190 156.0 L195 156.6 L200 148.3 L205 147.0 L210 148.3 L215 154.2 L220 154.7 L225 158.1 L230 160.1 L235 164.5 L240 161.7 L245 154.0 L250 158.7 L255 152.7 L260 149.8 L265 148.6 L270 154.8 L275 154.7 L280 158.9 L285 159.9 L290 164.9 L295 162.9 L300 159.4 L305 154.6 L310 155.4 L315 150.5 L320 145.4 L325 149.0 L330 153.3 L335 159.9 L340 155.0 L345 161.3 L350 160.5 L355 163.7 L360 154.6 L365 156.5 L370 151.0 L375 149.9 L380 145.9 L385 153.9 L390 154.6 L395 150.9 L400 138.9 L405 138.8 L410 148.9 L415 156.9 L420 165.1 L425 162.1 L430 154.9 L435 146.4 L440 149.4 L445 154.3 L450 161.6 L455 157.8 L460 159.9 L465 162.4 L470 158.5 L475 152.5 L480 149.0 L485 152.8 L490 148.0 L495 147.9 L500 150.6 L505 160.0 L510 159.7 L515 161.4 L520 160.6 L525 164.8 L530 156.8 L535 154.3 L540 149.3 L545 152.3 L550 152.8 L555 148.8 L560 158.0 L565 161.9 L570 159.8 L575 159.9 L580 164.7 L585 159.2 L590 156.7 L595 149.2 L600 151.1 L605 151.0 L610 152.5 L615 153.6 L620 162.4 L625 164.1 L630 161.1 L635 161.4 L640 161.0 L645 159.1 L650 148.1 L655 147.9 L660 148.7 L665 153.9 L670 148.3 L675 159.8 L680 161.2 L685 165.1 L690 158.6 L695 160.9 L700 158.2 L705 152.0 L710 149.9 L715 150.6 L720 154.0 L725 152.8 L730 156.0 L735 156.0 L740 166.9 L745 158.7 L750 157.6 L755 155.1 L760 159.6 L765 147.9 L770 150.2 L775 152.6 L780 155.4 L785 153.5 L790 156.4 L795 163.6 L800 164.8"/>
+        <path class="trace" d="M0 208.4 L5 208.6 L10 210.6 L15 212.6 L20 207.9 L25 213.3 L30 217.8 L35 222.0 L40 215.3 L45 218.4 L50 213.6 L55 213.8 L60 205.4 L65 210.3 L70 209.5 L75 215.4 L80 210.2 L85 220.2 L90 223.3 L95 215.6 L100 215.2 L105 215.9 L110 218.2 L115 207.6 L120 207.4 L125 207.5 L130 217.9 L135 209.8 L140 216.5 L145 216.4 L150 222.2 L155 217.6 L160 212.4 L165 215.9 L170 212.4 L175 209.9 L180 208.0 L185 212.6 L190 215.4 L195 215.3 L200 212.5 L205 220.3 L210 217.5 L215 215.6 L220 210.2 L225 213.2 L230 208.4 L235 206.8 L240 210.9 L245 212.6 L250 216.9 L255 216.1 L260 217.5 L265 222.0 L270 219.4 L275 212.5 L280 213.0 L285 210.0 L290 210.0 L295 208.2 L300 214.4 L305 214.7 L310 216.6 L315 214.3 L320 218.0 L325 217.8 L330 215.5 L335 210.3 L340 213.2 L345 211.3 L350 205.2 L355 210.9 L360 211.9 L365 218.9 L370 216.7 L375 220.8 L380 220.2 L385 219.4 L390 212.6 L395 212.8 L400 211.7 L405 211.3 L410 206.3 L415 212.3 L420 218.5 L425 218.1 L430 218.5 L435 215.3 L440 218.9 L445 214.9 L450 209.2 L455 208.2 L460 212.3 L465 207.5 L470 211.5 L475 216.8 L480 218.4 L485 218.8 L490 214.8 L495 219.5 L500 215.8 L505 211.3 L510 204.9 L515 210.8 L520 211.9 L525 211.5 L530 208.6 L535 221.4 L540 221.2 L545 217.9 L550 213.7 L555 216.8 L560 212.9 L565 207.9 L570 206.7 L575 209.2 L580 211.8 L585 209.5 L590 218.1 L595 219.5 L600 220.9 L605 213.8 L610 217.9 L615 214.6 L620 212.5 L625 204.2 L630 208.5 L635 214.6 L640 210.1 L645 212.6 L650 217.2 L655 223.9 L660 215.5 L665 215.3 L670 212.7 L675 216.1 L680 207.4 L685 210.9 L690 210.8 L695 216.9 L700 209.1 L705 212.8 L710 220.1 L715 223.0 L720 216.4 L725 213.9 L730 213.3 L735 210.9 L740 211.1 L745 207.8 L750 216.2 L755 215.0 L760 214.1 L765 212.9 L770 220.8 L775 218.1 L780 216.2 L785 214.6 L790 215.4 L795 211.0 L800 207.8"/>
+        <path class="trace" d="M0 271.8 L5 270.2 L10 269.4 L15 268.6 L20 263.0 L25 266.6 L30 272.2 L35 279.2 L40 271.4 L45 275.1 L50 276.6 L55 278.2 L60 267.5 L65 266.9 L70 268.4 L75 266.4 L80 264.7 L85 269.2 L90 278.5 L95 277.2 L100 278.0 L105 274.6 L110 277.7 L115 270.1 L120 271.1 L125 266.0 L130 269.9 L135 263.8 L140 268.7 L145 272.3 L150 278.4 L155 275.2 L160 275.8 L165 278.4 L170 273.8 L175 268.2 L180 263.5 L185 268.4 L190 268.7 L195 268.2 L200 269.2 L205 278.8 L210 277.2 L215 276.2 L220 275.4 L225 275.8 L230 273.9 L235 265.9 L240 263.6 L245 269.6 L250 269.5 L255 270.2 L260 273.6 L265 275.3 L270 278.9 L275 272.5 L280 276.4 L285 274.9 L290 270.1 L295 262.8 L300 265.7 L305 271.4 L310 269.4 L315 267.9 L320 273.1 L325 279.5 L330 278.6 L335 276.1 L340 273.0 L345 276.6 L350 267.9 L355 265.1 L360 264.3 L365 275.5 L370 270.9 L375 271.6 L380 277.4 L385 279.9 L390 274.0 L395 271.1 L400 270.8 L405 267.4 L410 265.0 L415 263.0 L420 273.7 L425 269.4 L430 276.3 L435 271.4 L440 280.4 L445 278.2 L450 275.9 L455 268.9 L460 270.1 L465 267.3 L470 264.2 L475 268.8 L480 270.7 L485 273.8 L490 274.4 L495 275.6 L500 277.7 L505 279.0 L510 269.9 L515 269.2 L520 266.0 L525 266.0 L530 265.4 L535 269.7 L540 274.9 L545 277.2 L550 273.4 L555 276.9 L560 281.2 L565 272.7 L570 268.3 L575 269.0 L580 269.5 L585 262.8 L590 265.8 L595 272.2 L600 280.0 L605 273.9 L610 279.2 L615 274.9 L620 275.8 L625 269.1 L630 269.9 L635 271.5 L640 267.0 L645 265.3 L650 267.7 L655 276.9 L660 277.4 L665 275.1 L670 276.0 L675 280.7 L680 273.1 L685 270.2 L690 266.3 L695 269.3 L700 265.8 L705 266.8 L710 273.8 L715 275.3 L720 275.8 L725 275.2 L730 276.4 L735 272.3 L740 269.2 L745 264.2 L750 268.5 L755 269.9 L760 271.3 L765 270.2 L770 275.8 L775 275.6 L780 274.7 L785 274.2 L790 277.0 L795 273.4 L800 264.9"/>
+      </svg>
+      <div class="container">
+        <div class="hero-inner">
+          <!-- EDIT: edition label -->
+          <p class="eyebrow"><span>Annual Winter Workshop Series</span><span class="dot" aria-hidden="true"></span><span>2027 Edition</span></p>
+          <h1 id="hero-title">AI in Healthcare</h1>
+          <p class="hero-kicker">One-Week Hybrid Short-Term Training Programme (STTP) cum Internship Opportunity</p>
+          <p class="hero-lede">
+            Five days of expert lectures, practical demonstrations and a public-dataset workshop on how
+            artificial intelligence is reshaping healthcare: from EEG and fMRI analysis and models of cognition
+            and emotion to trustworthy, human-centred clinical systems.
+          </p>
+          <!-- EDIT: dates / format / venue -->
+          <ul class="hero-facts">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg>
+              <span><time datetime="2027-01-04">4</time>–<time datetime="2027-01-08">8 January 2027</time></span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg>
+              <span>Hybrid: on campus &amp; online</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              <span>SVNIT Surat, Gujarat</span>
+            </li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://forms.gle/d3yzmmZv6EbZoY3cA">
+              Register now
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
+            </a>
+            <a class="btn btn-outline" href="#speakers">Meet the speakers</a>
+          </div>
+          <!-- EDIT: data-deadline is the registration cut-off (ISO date-time, Indian Standard Time).
+               The text inside is what visitors see if JavaScript is off. -->
+          <p class="reg-status" id="reg-status" data-deadline="2026-12-25T23:59:59+05:30" data-deadline-label="25 December 2026">
+            <span class="pulse" aria-hidden="true"></span>
+            <span class="reg-status-text">Last date to register: 25 December 2026</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== KEY FACTS ===================== -->
+    <section class="facts-strip" aria-label="Key facts">
+      <div class="container">
+        <ul>
+          <li><strong>5 days</strong><span>4–8 January 2027</span></li>
+          <li><strong>Hybrid</strong><span>On campus &amp; online</span></li>
+          <li><strong>50 seats</strong><span>First come, first served</span></li>
+          <li><strong>Certificate</strong><span>With 75% attendance</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">About the programme</p>
+          <h2 id="about-title">Where computation meets the clinic, the brain and behaviour</h2>
+          <p class="lead">
+            Artificial intelligence is reshaping healthcare through advances in machine learning, deep learning,
+            biomedical signal analysis, neuroimaging and clinical decision support.
+          </p>
+          <p>
+            This five-day Short-Term Training Programme (STTP) brings together foundational AI concepts and emerging
+            applications in brain, behaviour, mental health and assistive healthcare. Participants will explore how
+            computational methods can support the analysis of EEG and fMRI, the modelling of cognition and emotion,
+            and the development of reliable, human-centred healthcare systems.
+          </p>
+          <p>
+            The programme combines lectures by researchers from leading institutions with hands-on work on public
+            healthcare datasets, and closes with a research discussion in which participants may present their own
+            proposal ideas.
+          </p>
+          <ul class="tag-list" aria-label="Topics covered">
+            <li>Machine learning</li>
+            <li>Deep learning</li>
+            <li>Biomedical signal analysis</li>
+            <li>Neuroimaging</li>
+            <li>Clinical decision support</li>
+            <li>EEG &amp; fMRI</li>
+            <li>Cognition</li>
+            <li>Emotion</li>
+            <li>Human-centred healthcare</li>
+          </ul>
+        </div>
+        <aside class="panel" aria-labelledby="format-title">
+          <h3 id="format-title">Programme format</h3>
+          <ul class="format-list">
+            <li>
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v11H3zM8 20h8M12 16v4"/></svg></span>
+              <span><strong>Expert lectures</strong><span>Eminent national and international academicians.</span></span>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12"/></svg></span>
+              <span><strong>Practical demonstrations</strong><span>Methods shown end to end, from data to model.</span></span>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg></span>
+              <span><strong>Public-dataset workshop</strong><span>Preprocessing, modelling, evaluation and reproducibility.</span></span>
+            </li>
+            <li>
+              <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/></svg></span>
+              <span><strong>Research discussion</strong><span>Present a proposal idea, with an internship opportunity for the top three.</span></span>
+            </li>
+          </ul>
+          <p class="series-note">
+            <strong>An annual winter series.</strong> AI in Healthcare is held each winter at SVNIT Surat in a hybrid
+            format. This page describes the <strong>2027 edition</strong>.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== LEARNING THEMES ===================== -->
+    <section class="section section-alt" id="themes" aria-labelledby="themes-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Course content</p>
+          <h2 id="themes-title">Learning themes</h2>
+          <p>Nine themes take participants from the fundamentals of AI to research frontiers in brain, behaviour and clinical practice.</p>
+        </div>
+        <!-- EDIT: one <li class="theme-card"> per theme; numbering is automatic -->
+        <ol class="themes-grid">
+          <li class="theme-card">
+            <h3>Fundamentals of AI</h3>
+            <p>Core concepts in AI, machine learning, deep learning, model training and evaluation.</p>
+          </li>
+          <li class="theme-card">
+            <h3>Computational Models of Cognition</h3>
+            <p>Attention, memory, meditation, and modelling cognitive and behavioural states.</p>
+          </li>
+          <li class="theme-card">
+            <h3>AI for fMRI and Neuroimaging</h3>
+            <p>Brain connectivity, connectome-based prediction, cognition and brain-related biomarkers.</p>
+          </li>
+          <li class="theme-card">
+            <h3>AI-Powered Brain–Computer Interfaces</h3>
+            <p>Neural-signal decoding for assistive technology, rehabilitation and neurofeedback.</p>
+          </li>
+          <li class="theme-card">
+            <h3>Trustworthy Clinical AI</h3>
+            <p>Explainability, uncertainty, fairness, privacy, validation and translation into clinical practice.</p>
+          </li>
+          <li class="theme-card">
+            <h3>AI for Mental Health</h3>
+            <p>Emotion, reward, stress, cognitive processes and data-driven mental-health research.</p>
+          </li>
+          <li class="theme-card">
+            <h3>AI for Emotion and Face Processing</h3>
+            <p>Emotion perception using behavioural measures, EEG/ERP and eye-tracking data.</p>
+          </li>
+          <li class="theme-card">
+            <h3>Foundational Models of EEG</h3>
+            <p>Self-supervised learning, representation learning, transfer learning and foundation-model opportunities for EEG.</p>
+          </li>
+          <li class="theme-card is-featured">
+            <h3>Hands-on Healthcare AI</h3>
+            <p>A practical workflow using public datasets: preprocessing, modelling, evaluation and reproducibility.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===================== SPEAKERS ===================== -->
+    <section class="section" id="speakers" aria-labelledby="speakers-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Resource persons</p>
+          <h2 id="speakers-title">Speakers</h2>
+          <p>Researchers working at the intersection of AI, neuroscience and healthcare. Session topics and timings will be announced with the schedule.</p>
+        </div>
+        <!--
+          EDIT: SPEAKERS
+          To add a speaker, copy one complete <li class="speaker-card"> ... </li> block,
+          paste it above the "More speakers" card, and change the name, affiliation,
+          bio, link and photo. Photos go in assets/img/speakers/ (square, about 400×400 px).
+          To replace a placeholder with a photo, swap the <div class="speaker-photo is-placeholder">
+          block for the <div class="speaker-photo"><img ...></div> form used by the other speakers.
+        -->
+        <ul class="speakers-grid">
+          <!-- Photo: placeholder. The IIT Kanpur profile page shows no photograph; add an approved one. -->
+          <li class="speaker-card">
+            <div class="speaker-photo is-placeholder" role="img" aria-label="Placeholder: photograph of Prof. Pragathi P. Balasubramani to be added">
+              <span class="initials" aria-hidden="true">PB</span>
+              <span class="placeholder-label" aria-hidden="true">Photo to be added</span>
+            </div>
+            <div class="speaker-body">
+              <h3>Prof. Pragathi P. Balasubramani</h3>
+              <p class="speaker-affil">Department of Cognitive Science, IIT Kanpur</p>
+              <p class="speaker-bio">
+                Assistant Professor of Cognitive Science at IIT Kanpur, directing the Translational Neuroscience and
+                Technology (TRANSiT) Lab and affiliated with the Mehta Family Center for Engineering in Medicine.
+                Works across cognitive, computational and translational neuroscience, including cognitive
+                brain–computer interfaces and technologies for clinical interventions. PhD from IIT Madras;
+                postdoctoral research at the University of Rochester and UC San Diego.
+              </p>
+              <p class="speaker-links">
+                <a href="https://iitk.ac.in/pragathi-p-balasubramani">IIT Kanpur profile<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h7v7M13 3L4 12"/></svg></a>
+                <a href="https://sites.google.com/site/pragathipriyadharsini/">Personal page<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h7v7M13 3L4 12"/></svg></a>
+              </p>
+            </div>
+          </li>
+
+          <!-- Photo source: https://faculty.iitmandi.ac.in/~varun/ -->
+          <li class="speaker-card">
+            <div class="speaker-photo">
+              <img src="assets/img/speakers/varun-dutt.jpg" alt="Portrait of Prof. Varun Dutt" width="400" height="400" loading="lazy" decoding="async">
+            </div>
+            <div class="speaker-body">
+              <h3>Prof. Varun Dutt</h3>
+              <p class="speaker-affil">School of Computing and Electrical Engineering, IIT Mandi</p>
+              <p class="speaker-bio">
+                Professor at IIT Mandi and Principal Investigator of the Applied Cognitive Science (ACS) Lab.
+                Research spans AI and cognitive modelling, human–computer interaction, and judgment and
+                decision-making. Serves as Dean, Resource Generation and Alumni Relations at IIT Mandi and as an
+                Academic Editor of <i>PLOS Computational Biology</i>. PhD in Engineering and Public Policy,
+                Carnegie Mellon University.
+              </p>
+              <p class="speaker-links">
+                <a href="https://faculty.iitmandi.ac.in/~varun/">IIT Mandi profile<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h7v7M13 3L4 12"/></svg></a>
+              </p>
+            </div>
+          </li>
+
+          <!-- Photo source: https://cns.iisc.ac.in/people/supratim-ray/ -->
+          <li class="speaker-card">
+            <div class="speaker-photo">
+              <img src="assets/img/speakers/supratim-ray.jpg" alt="Portrait of Prof. Supratim Ray" width="400" height="400" loading="lazy" decoding="async">
+            </div>
+            <div class="speaker-body">
+              <h3>Prof. Supratim Ray</h3>
+              <p class="speaker-affil">Centre for Neuroscience, Indian Institute of Science (IISc), Bengaluru</p>
+              <p class="speaker-bio">
+                Professor and Chair of the Centre for Neuroscience at IISc. The lab studies the neural basis of
+                high-level cognition such as attention and meditation, with a focus on gamma rhythms, using EEG in
+                healthy ageing, mild cognitive impairment and early Alzheimer's disease, with applications in
+                brain–computer interfacing and clinical diagnosis. PhD in Biomedical Engineering, Johns Hopkins
+                University; postdoctoral research at Harvard Medical School.
+              </p>
+              <p class="speaker-links">
+                <a href="https://cns.iisc.ac.in/people/supratim-ray/">IISc profile<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h7v7M13 3L4 12"/></svg></a>
+              </p>
+            </div>
+          </li>
+
+          <!-- Photo source: https://iitj.ac.in/People/Profile/fe997eee-5f46-4971-926c-5bf3a32f506f -->
+          <li class="speaker-card">
+            <div class="speaker-photo">
+              <img src="assets/img/speakers/dipanjan-roy.jpg" alt="Portrait of Prof. Dipanjan Roy" width="400" height="400" loading="lazy" decoding="async">
+            </div>
+            <div class="speaker-body">
+              <h3>Prof. Dipanjan Roy</h3>
+              <p class="speaker-affil">Department of Bioscience and Bioengineering, IIT Jodhpur</p>
+              <p class="speaker-bio">
+                Professor at IIT Jodhpur, leading the Cognitive Brain Dynamics Laboratory. Research spans
+                computational and network neuroscience and brain-inspired AI, including brain ageing,
+                neurodevelopment, multisensory perception and emotion dynamics, using EEG, MEG, fMRI and
+                whole-brain modelling. Previously Associate Professor at the National Brain Research Centre (NBRC),
+                Manesar. PhD from the CNRS Institute of Systems Neuroscience, France; Fellow of the National Academy
+                of Sciences, India.
+              </p>
+              <p class="speaker-links">
+                <a href="https://iitj.ac.in/People/Profile/fe997eee-5f46-4971-926c-5bf3a32f506f">IIT Jodhpur profile<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h7v7M13 3L4 12"/></svg></a>
+              </p>
+            </div>
+          </li>
+
+          <!-- Photo source: https://erp.nitw.ac.in/ext/profile/cs-mkbajpai -->
+          <li class="speaker-card">
+            <div class="speaker-photo">
+              <img src="assets/img/speakers/manish-kumar-bajpai.jpg" alt="Portrait of Dr. Manish Kumar Bajpai" width="400" height="400" loading="lazy" decoding="async">
+            </div>
+            <div class="speaker-body">
+              <h3>Dr. Manish Kumar Bajpai</h3>
+              <p class="speaker-affil">Department of Computer Science and Engineering, NIT Warangal</p>
+              <p class="speaker-bio">
+                Associate Professor of Computer Science and Engineering at NIT Warangal, previously at IIITDM
+                Jabalpur. Research areas include image reconstruction, machine vision, high-performance computing
+                and mesh-free computation; recent work includes EEG-based depression detection and limited-view
+                computed tomography. PhD, IIT Kanpur.
+              </p>
+              <p class="speaker-links">
+                <a href="https://erp.nitw.ac.in/ext/profile/cs-mkbajpai">NIT Warangal profile<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h7v7M13 3L4 12"/></svg></a>
+              </p>
+            </div>
+          </li>
+
+          <!-- Keep this card until the speaker list is final -->
+          <li class="speaker-card is-tba">
+            <div class="speaker-body">
+              <p><span class="pending">Announcing soon</span></p>
+              <h3>More speakers to be announced</h3>
+              <p class="speaker-bio">
+                Resource persons include eminent national and international academicians from the IITs, the
+                University of Groningen, the University of California and Northeastern University. Further names
+                will be added here as they are confirmed.
+              </p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== SCHEDULE ===================== -->
+    <section class="section section-alt" id="schedule" aria-labelledby="schedule-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Programme</p>
+          <h2 id="schedule-title">Schedule</h2>
+          <p>Five days, Monday 4 to Friday 8 January 2027, in a hybrid format.</p>
+        </div>
+
+        <!-- EDIT: remove this notice once the schedule is published -->
+        <div class="schedule-notice" role="note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          <p><strong>The detailed day-wise schedule and session timings will be announced soon.</strong>
+            Venue and online joining details are also yet to be announced.</p>
+        </div>
+
+        <ol class="days">
+          <li class="day"><span class="day-label">Day 1</span><time datetime="2027-01-04">4 January<small>Monday</small></time><p><span class="pending">To be announced</span></p></li>
+          <li class="day"><span class="day-label">Day 2</span><time datetime="2027-01-05">5 January<small>Tuesday</small></time><p><span class="pending">To be announced</span></p></li>
+          <li class="day"><span class="day-label">Day 3</span><time datetime="2027-01-06">6 January<small>Wednesday</small></time><p><span class="pending">To be announced</span></p></li>
+          <li class="day"><span class="day-label">Day 4</span><time datetime="2027-01-07">7 January<small>Thursday</small></time><p><span class="pending">To be announced</span></p></li>
+          <li class="day"><span class="day-label">Day 5</span><time datetime="2027-01-08">8 January<small>Friday</small></time><p><span class="pending">To be announced</span></p></li>
+        </ol>
+
+        <!--
+          EDIT: PUBLISHED SCHEDULE TEMPLATE
+          When the programme is final: (1) delete the .schedule-notice block above,
+          (2) replace each "To be announced" badge with a one-line summary of the day
+          (or delete the <ol class="days"> list), and (3) uncomment the table below
+          and fill in one <tr> per session. Times are in IST.
+
+        <div class="table-scroll">
+          <table class="schedule-table">
+            <caption>Day-wise programme (all times IST)</caption>
+            <thead>
+              <tr><th scope="col">Date</th><th scope="col">Time</th><th scope="col">Session</th><th scope="col">Speaker</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Mon 4 Jan</td><td>10:00–11:30</td><td>Session title</td><td>Speaker name</td></tr>
+              <tr><td>Mon 4 Jan</td><td>11:45–13:15</td><td>Session title</td><td>Speaker name</td></tr>
+            </tbody>
+          </table>
+        </div>
+        -->
+      </div>
+    </section>
+
+    <!-- ===================== INTERNSHIP ===================== -->
+    <section class="section" id="internship" aria-labelledby="internship-title">
+      <div class="container">
+        <div class="internship">
+          <div>
+            <p class="eyebrow">Cum internship opportunity</p>
+            <h2 id="internship-title">Present a research idea, compete for an internship</h2>
+            <p>
+              As part of the research discussion, participants may voluntarily submit and present a research
+              proposal idea. The three top proposals are intended to receive an internship opportunity and a
+              certificate of recognition.
+            </p>
+            <p class="fine">
+              Participation is optional. Award of internships and certificates of recognition is subject to
+              confirmation by the organisers. The submission format and deadline will be shared by the organisers.
+            </p>
+          </div>
+          <ol class="steps">
+            <li><strong>Register and attend</strong><span>Join the STTP on campus or online.</span></li>
+            <li><strong>Develop a proposal idea</strong><span>Draw on the lectures, demonstrations and the public-dataset workshop.</span></li>
+            <li><strong>Submit and present</strong><span>Share your idea in the research discussion session.</span></li>
+            <li><strong>Top three recognised</strong><span>Internship opportunity and certificate of recognition, subject to organiser confirmation.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== REGISTRATION ===================== -->
+    <section class="section section-alt" id="registration" aria-labelledby="registration-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Registration</p>
+          <h2 id="registration-title">Join the 2027 edition</h2>
+          <p>Seats are limited to 50 participants. Selection is based on eligibility, on a first-come, first-served basis.</p>
+        </div>
+
+        <div class="reg-grid">
+          <div class="reg-col">
+            <div class="panel">
+              <h3>Eligibility &amp; selection</h3>
+              <ul class="check-list">
+                <li><strong>Who can apply:</strong> students and faculty members from academic institutes and universities, research scholars, UG and PG students, and industry personnel working in the concerned or allied disciplines.</li>
+                <li><strong>Seats:</strong> limited to 50 participants.</li>
+                <li><strong>Selection:</strong> based on eligibility and on a first-come, first-served basis.</li>
+                <li><strong>Certificate:</strong> awarded to participants who attend at least 75% of the sessions and successfully complete the STTP.</li>
+              </ul>
+            </div>
+
+            <!-- EDIT: registration fees -->
+            <div class="panel">
+              <table class="fee-table">
+                <caption>Registration fee</caption>
+                <thead>
+                  <tr><th scope="col">Participant category</th><th scope="col">Fee</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Students (UG / PG / PhD)</td><td>₹500</td></tr>
+                  <tr><td>Academicians / Researchers / Scientists</td><td>₹1,000</td></tr>
+                  <tr><td>Practising engineers / Professionals</td><td>₹2,000</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="reg-col">
+            <!-- EDIT: important dates -->
+            <div class="panel">
+              <h3>Important dates</h3>
+              <ol class="timeline">
+                <li class="is-key"><time datetime="2026-12-25">25 Dec 2026</time><span>Last date to register</span></li>
+                <li><time datetime="2026-12-29">29 Dec 2026</time><span>List of eligible candidates</span></li>
+                <li><time datetime="2027-01-04">4–8 Jan 2027</time><span>Programme (hybrid)</span></li>
+              </ol>
+            </div>
+
+            <!-- EDIT: registration form link (appears in several places; search for "forms.gle") -->
+            <div class="reg-cta">
+              <h3>Register online</h3>
+              <p>Complete the registration process through the Google Form.</p>
+              <a class="btn btn-primary" href="https://forms.gle/d3yzmmZv6EbZoY3cA">
+                Open registration form
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg>
+              </a>
+              <p class="form-url">Form link: <a href="https://forms.gle/d3yzmmZv6EbZoY3cA">https://forms.gle/d3yzmmZv6EbZoY3cA</a></p>
+            </div>
+
+            <!-- EDIT: fee payment details, reproduced exactly from the programme flyer -->
+            <details class="payment">
+              <summary>Fee payment details (from the programme flyer)</summary>
+              <div class="payment-body">
+                <dl>
+                  <dt>Account name</dt><dd>Director, SVNIT-CCE</dd>
+                  <dt>Account no.</dt><dd>37030749143</dd>
+                  <dt>Bank</dt><dd>State Bank of India, SVRCET Branch, SVNIT Campus, Ichchhanath, Surat</dd>
+                  <dt>IFSC</dt><dd>SBIN0003320</dd>
+                </dl>
+                <p>When paying through net banking, write “STTP Code Registration Fee” in the remarks, and save the
+                  receipt or a screenshot of the payment.</p>
+                <p><a href="assets/docs/AI-in-Healthcare-STTP-2027-flyer.pdf">Download the programme flyer (PDF)</a></p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ORGANISERS ===================== -->
+    <section class="section" id="organisers" aria-labelledby="organisers-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Organisers</p>
+          <h2 id="organisers-title">Organisers &amp; coordinators</h2>
+          <p>Organised by the Department of Computer Science and Engineering and the Department of Artificial Intelligence, SVNIT Surat.</p>
+        </div>
+
+        <div class="org-grid">
+          <div class="panel host-card">
+            <p class="eyebrow">Host institute</p>
+            <h3>Sardar Vallabhbhai National Institute of Technology, Surat</h3>
+            <p>
+              An autonomous institute under the Ministry of Education, Government of India. Established in 1961 as
+              Sardar Vallabhbhai Regional College of Engineering &amp; Technology, it was given the status of National
+              Institute of Technology in 2002, and offers undergraduate, postgraduate and PhD programmes across
+              engineering and the applied sciences.
+            </p>
+            <ul class="depts">
+              <li><strong>Department of Artificial Intelligence (DoAI)</strong>
+                <span>Established in 2023; offers B.Tech., 5-year Integrated Postgraduate (B.Tech. + M.Tech.) and PhD programmes in Artificial Intelligence.</span></li>
+              <li><strong>Department of Computer Science and Engineering (DoCS)</strong>
+                <span>Co-organiser of the programme.</span></li>
+            </ul>
+            <p style="margin:1.25rem 0 0"><a href="https://www.svnit.ac.in">www.svnit.ac.in</a> · Surat, Gujarat, India – 395007</p>
+          </div>
+
+          <!-- EDIT: organising committee -->
+          <div class="panel">
+            <div class="people-group">
+              <h3>Patron</h3>
+              <ul class="people">
+                <li><strong>Prof. Anupam Shukla</strong><span>Director, SVNIT Surat</span></li>
+              </ul>
+            </div>
+            <div class="people-group">
+              <h3>Conveners</h3>
+              <ul class="people">
+                <li><strong>Prof. Sankita Patel</strong><span>Head, Department of Computer Science and Engineering (DoCS), SVNIT</span></li>
+                <li><strong>Dr. Tanmoy Hazra</strong><span>Head, Department of Artificial Intelligence (DoAI), SVNIT</span></li>
+              </ul>
+            </div>
+            <div class="people-group">
+              <h3>Programme coordinators</h3>
+              <ul class="people">
+                <li><strong>Dr. Bhavna Bajpai</strong><span>DoCS, SVNIT</span></li>
+                <li><strong><a href="https://drsudhakar.github.io/website/index.html">Dr. Sudhakar Mishra</a></strong><span>DoAI, SVNIT</span></li>
+                <li><strong>Dr. Abhilasha Chaudhary</strong><span>DoCS, SVNIT</span></li>
+                <li><strong>Dr. Vishesh P. Gaikwad</strong></li>
+              </ul>
+            </div>
+            <!-- EDIT: contact details, as printed on the programme flyer -->
+            <div class="people-group">
+              <h3>Contact</h3>
+              <ul class="contact-list">
+                <li>Phone: <a href="tel:+917607597354">+91 76075 97354</a>, <a href="tel:+917318317901">+91 73183 17901</a></li>
+                <li><a href="mailto:bhavna@coed.svnit.ac.in">bhavna@coed.svnit.ac.in</a></li>
+                <li><a href="mailto:sudhakarm@aid.svnit.ac.in">sudhakarm@aid.svnit.ac.in</a></li>
+                <li><a href="mailto:abhilasha@coed.svnit.ac.in">abhilasha@coed.svnit.ac.in</a></li>
+                <li><a href="mailto:vgaikwad@coed.svnit.ac.in">vgaikwad@coed.svnit.ac.in</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>AI in Healthcare</h2>
+          <p>Annual Winter Workshop Series<br>
+            Department of Artificial Intelligence &amp; Department of Computer Science and Engineering<br>
+            Sardar Vallabhbhai National Institute of Technology, Surat, Gujarat, India – 395007</p>
+        </div>
+        <nav aria-label="Footer">
+          <h3>On this page</h3>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#themes">Learning themes</a></li>
+            <li><a href="#speakers">Speakers</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+            <li><a href="#registration">Registration</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h3>Useful links</h3>
+          <ul>
+            <li><a href="https://forms.gle/d3yzmmZv6EbZoY3cA">Registration form</a></li>
+            <li><a href="assets/docs/AI-in-Healthcare-STTP-2027-flyer.pdf">Programme flyer (PDF)</a></li>
+            <li><a href="https://www.svnit.ac.in">SVNIT Surat</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="current-year">2026</span> AI in Healthcare Winter Workshop Series · SVNIT Surat</p>
+        <p>2027 edition: 4–8 January 2027 · Hybrid</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
